@@ -1,0 +1,962 @@
+fileFormatVersion: 2
+guid: 2ffc7364907e9d745bd7e27ee5da8e04
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 937893941707741750
+    second: SHM-Logo_0
+  - first:
+      213: 2514575733642800241
+    second: SHM-Logo_1
+  - first:
+      213: 1827497398029388879
+    second: SHM-Logo_2
+  - first:
+      213: 1159325168711753798
+    second: SHM-Logo_3
+  - first:
+      213: -5739663709358512879
+    second: SHM-Logo_4
+  - first:
+      213: 667907266518664275
+    second: SHM-Logo_5
+  - first:
+      213: -7455156614419768411
+    second: SHM-Logo_6
+  - first:
+      213: -7612705260323505328
+    second: SHM-Logo_7
+  - first:
+      213: 3029637722435560801
+    second: SHM-Logo_8
+  - first:
+      213: -1763779534758107623
+    second: SHM-Logo_9
+  - first:
+      213: -451147681493139919
+    second: SHM-Logo_10
+  - first:
+      213: 3849630791005815259
+    second: SHM-Logo_11
+  - first:
+      213: -6231579535508417124
+    second: SHM-Logo_12
+  - first:
+      213: -5544963544897729758
+    second: SHM-Logo_13
+  - first:
+      213: -4759484244223384676
+    second: SHM-Logo_14
+  - first:
+      213: 6510037294488451356
+    second: SHM-Logo_15
+  - first:
+      213: -6552954638345274628
+    second: SHM-Logo_16
+  - first:
+      213: 7369679024262692454
+    second: SHM-Logo_17
+  - first:
+      213: -8867244626463367722
+    second: SHM-Logo_18
+  - first:
+      213: 8001613084786284828
+    second: SHM-Logo_19
+  - first:
+      213: 2920158098272634572
+    second: SHM-Logo_20
+  - first:
+      213: -4974533602148760813
+    second: SHM-Logo_21
+  - first:
+      213: 4818925152861048535
+    second: SHM-Logo_22
+  - first:
+      213: 9201993110199839153
+    second: SHM-Logo_23
+  - first:
+      213: -3903573445063821447
+    second: SHM-Logo_24
+  - first:
+      213: 6828866583428105931
+    second: SHM-Logo_25
+  - first:
+      213: -7444277122384853873
+    second: SHM-Logo_26
+  - first:
+      213: -6278668729127517116
+    second: SHM-Logo_27
+  - first:
+      213: 5820301990664567731
+    second: SHM-Logo_28
+  - first:
+      213: 2097966452707119797
+    second: SHM-Logo_29
+  - first:
+      213: 3320358275795803005
+    second: SHM-Logo_30
+  - first:
+      213: 2971962188045595723
+    second: SHM-Logo_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SHM-Logo_0
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 486
+        width: 739
+        height: 1636
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a1b702291140d00800000000000000
+      internalID: 937893941707741750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_1
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 1771
+        width: 365
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ca8949e4195e220800000000000000
+      internalID: 2514575733642800241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_2
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 1760
+        width: 287
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c0e7573339c5910800000000000000
+      internalID: 1827497398029388879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_3
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 1771
+        width: 366
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640eb3c3910c61010800000000000000
+      internalID: 1159325168711753798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_4
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 641
+        width: 577
+        height: 1482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1152c71344e9850b0800000000000000
+      internalID: -5739663709358512879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_5
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 1560
+        width: 314
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3544fb3ce12e44900800000000000000
+      internalID: 667907266518664275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_6
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 1693
+        width: 75
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab1b9cee86f98890800000000000000
+      internalID: -7455156614419768411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_7
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 658
+        width: 753
+        height: 923
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b7baa46ec3a5690800000000000000
+      internalID: -7612705260323505328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_8
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 464
+        width: 608
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16525e3f47f6b0a20800000000000000
+      internalID: 3029637722435560801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_9
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 779
+        width: 102
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916a3a8abdbc587e0800000000000000
+      internalID: -1763779534758107623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_10
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 743
+        width: 115
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e3c5fe2933db9f0800000000000000
+      internalID: -451147681493139919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_11
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 454
+        width: 615
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1ce46eec2ac6530800000000000000
+      internalID: 3849630791005815259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_12
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 643
+        width: 269
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c955d64cd6bf489a0800000000000000
+      internalID: -6231579535508417124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_13
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 576
+        width: 111
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b41edc8055c03b0800000000000000
+      internalID: -5544963544897729758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_14
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 546
+        width: 96
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c932ff4fb4ae2fdb0800000000000000
+      internalID: -4759484244223384676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_15
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 240
+        width: 96
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19778c7d6c485a50800000000000000
+      internalID: 6510037294488451356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_16
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 241
+        width: 34
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa7e28b97a3f05a0800000000000000
+      internalID: -6552954638345274628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_17
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 241
+        width: 102
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e33ddb60c564660800000000000000
+      internalID: 7369679024262692454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_18
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 241
+        width: 101
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddd82f2ef731f480800000000000000
+      internalID: -8867244626463367722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_19
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 241
+        width: 101
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19ddccc4b07b0f60800000000000000
+      internalID: 8001613084786284828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_20
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 242
+        width: 34
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc64587915c768820800000000000000
+      internalID: 2920158098272634572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_21
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 240
+        width: 96
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313cda88b08e6fab0800000000000000
+      internalID: -4974533602148760813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_22
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 241
+        width: 101
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de4a7f05e240e240800000000000000
+      internalID: 4818925152861048535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_23
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 241
+        width: 105
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9ad0fbafb04bf70800000000000000
+      internalID: 9201993110199839153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_24
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 241
+        width: 98
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977b25c32a8b3d9c0800000000000000
+      internalID: -3903573445063821447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_25
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 241
+        width: 106
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc684cb0af105ce50800000000000000
+      internalID: 6828866583428105931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_26
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 74
+        width: 129
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f840fae066d90b890800000000000000
+      internalID: -7444277122384853873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_27
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 73
+        width: 95
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44440028e00bdd8a0800000000000000
+      internalID: -6278668729127517116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_28
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 73
+        width: 94
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb7f0fb2ddd5c050800000000000000
+      internalID: 5820301990664567731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_29
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 74
+        width: 85
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b25b4c8f597d1d10800000000000000
+      internalID: 2097966452707119797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_30
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 73
+        width: 97
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b56d38248441e20800000000000000
+      internalID: 3320358275795803005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHM-Logo_31
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 74
+        width: 129
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44b9582dd78e3920800000000000000
+      internalID: 2971962188045595723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SHM-Logo_0: 937893941707741750
+      SHM-Logo_1: 2514575733642800241
+      SHM-Logo_10: -451147681493139919
+      SHM-Logo_11: 3849630791005815259
+      SHM-Logo_12: -6231579535508417124
+      SHM-Logo_13: -5544963544897729758
+      SHM-Logo_14: -4759484244223384676
+      SHM-Logo_15: 6510037294488451356
+      SHM-Logo_16: -6552954638345274628
+      SHM-Logo_17: 7369679024262692454
+      SHM-Logo_18: -8867244626463367722
+      SHM-Logo_19: 8001613084786284828
+      SHM-Logo_2: 1827497398029388879
+      SHM-Logo_20: 2920158098272634572
+      SHM-Logo_21: -4974533602148760813
+      SHM-Logo_22: 4818925152861048535
+      SHM-Logo_23: 9201993110199839153
+      SHM-Logo_24: -3903573445063821447
+      SHM-Logo_25: 6828866583428105931
+      SHM-Logo_26: -7444277122384853873
+      SHM-Logo_27: -6278668729127517116
+      SHM-Logo_28: 5820301990664567731
+      SHM-Logo_29: 2097966452707119797
+      SHM-Logo_3: 1159325168711753798
+      SHM-Logo_30: 3320358275795803005
+      SHM-Logo_31: 2971962188045595723
+      SHM-Logo_4: -5739663709358512879
+      SHM-Logo_5: 667907266518664275
+      SHM-Logo_6: -7455156614419768411
+      SHM-Logo_7: -7612705260323505328
+      SHM-Logo_8: 3029637722435560801
+      SHM-Logo_9: -1763779534758107623
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
